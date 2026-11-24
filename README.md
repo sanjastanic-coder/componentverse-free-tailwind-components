@@ -339,6 +339,99 @@ export const CyberRadarPulse: React.FC<CyberRadarPulseProps> = ({
 
 export default CyberRadarPulse;
 ```
+---
+
+## ⚡ FREE MODULE #11: Cyber Pulse Badge (Tuesday Drop)
+
+A zero-dependency interactive system status pill featuring a synchronized sonar pulse, laser hover sweep, and responsive telemetry counter.
+
+```tsx
+import React from 'react';
+
+export interface CyberPulseBadgeProps
+  extends React.HTMLAttributes<HTMLElement> {
+  label?: string;
+  metric?: string;
+  interactive?: boolean;
+  disabled?: boolean;
+}
+
+export function CyberPulseBadge({
+  label = 'SYS_NODE // ACTIVE',
+  metric = '99.98Hz',
+  interactive = true,
+  disabled = false,
+  className = '',
+  ...props
+}: CyberPulseBadgeProps) {
+  const baseClasses = [
+    'group relative inline-flex max-w-full items-center gap-2.5 sm:gap-3 overflow-hidden rounded-full text-left',
+    'border border-emerald-500/40 bg-zinc-950/90 px-3.5 py-1.5 sm:px-4',
+    'font-mono text-[11px] sm:text-xs tracking-widest text-emerald-400',
+    'shadow-[0_0_20px_rgba(16,185,129,0.18)] transition-all duration-300 select-none',
+    interactive && !disabled
+      ? 'cursor-pointer hover:border-emerald-400 hover:shadow-[0_0_28px_rgba(16,185,129,0.45)] active:scale-[0.98] active:border-emerald-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400/70'
+      : '',
+    disabled ? 'opacity-50 cursor-not-allowed' : '',
+    className,
+  ]
+    .filter(Boolean)
+    .join(' ');
+
+  const content = (
+    <>
+      {interactive && !disabled && (
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent transition-transform duration-700 ease-out group-hover:translate-x-full group-active:translate-x-full"
+        />
+      )}
+
+      <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
+        <span
+          className={`absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 ${
+            disabled ? 'hidden' : 'animate-ping motion-reduce:animate-none'
+          }`}
+        />
+        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
+      </span>
+
+      <span className="relative z-10 truncate font-semibold text-emerald-300 transition-colors group-hover:text-white group-active:text-white">
+        {label}
+      </span>
+
+      {metric && (
+        <span className="relative z-10 shrink-0 whitespace-nowrap rounded border border-emerald-500/30 bg-emerald-500/15 px-1.5 py-0.5 text-[10px] text-emerald-300">
+          {metric}
+        </span>
+      )}
+    </>
+  );
+
+  if (interactive) {
+    return (
+      <button
+        type="button"
+        disabled={disabled}
+        className={baseClasses}
+        {...(props as React.ButtonHTMLAttributes<HTMLButtonElement>)}
+      >
+        {content}
+      </button>
+    );
+  }
+
+  return (
+    <div
+      role="status"
+      className={baseClasses}
+      {...(props as React.HTMLAttributes<HTMLDivElement>)}
+    >
+      {content}
+    </div>
+  );
+}
+```
 
 💎 Want More? Get All-Access Lifetime!
 Unlock our full premium catalog including:
@@ -361,7 +454,13 @@ An ultra-dense mathematical canvas tracking vector network designed for futurist
 
 👉 Unlock Lifetime Access & Explore Premium Drop #09 on [ComponentVerse.space](https://componentverse.space)
 
-👉 Explore Premium Components on [ComponentVerse](https://componentverse.space)
 
+---
+
+## 🚀 NEW RELEASE: Premium Drop #12 — Neural Data Stream
+
+An interactive 2D Canvas telemetry matrix rendering high-velocity neural data streams with real-time pointer acceleration.
+
+🔒 **PREMIUM ONLY:** Experience the live interactive demo on [www.componentverse.space](https://componentverse.space).
 
 
