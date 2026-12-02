@@ -436,7 +436,7 @@ export function CyberPulseBadge({
 
 Synchronized telemetry status pill with animated signal bars, laser hover sweep, and real-time latency readout. 
 
-*(Kompletan kod za `CyberSignalBadge.tsx` možete implementirati direktno u svoj projekto-fajl prema vašim standardima).*
+*(Full source code for CyberSignalBadge.tsx is available in the components/CyberSignalBadge.tsx).*
 
 💎 Want More? Get All-Access Lifetime!
 Unlock our full premium catalog including:
