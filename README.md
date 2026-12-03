@@ -1,5 +1,7 @@
 # ⚡ ComponentVerse — Free Tailwind & Next.js Components
 
+> ⭐ **Like these free components?** Please give this repository a **Star** at the top right — it helps more developers discover our open-source modules!
+
 Production-ready, **Zero-Dependency** animated UI components built for **Next.js** and **Tailwind CSS**.
 
 > 🚀 **Want all 10+ Premium Animated Components?**  
