@@ -9,10 +9,16 @@ Production-ready, **Zero-Dependency** animated UI components built for **Next.js
 
 ---
 
+🚀 **Want all 13+ Premium Animated Components?**
+
+Unlock the full interactive catalog (including **Biometric Hold Trigger**, **Green Rooster Matrix**, **Quantum Particle Orbit**, **Neural Data Stream**, **Quantum Waveform**, and weekly Tuesday Drops) at **www.componentverse.space**!
+
 ### 💎 Available Plans on ComponentVerse
-* **Free Starter ($0):** Test Free Module #02 (`Neon Glow Card`) immediately.
-* **Pro Monthly ($49.90/mo):** Full access to all 10+ components & weekly Tuesday Drops.
-* **All-Access Lifetime ($99):** One-time payment. Unlimited lifetime access to all modules.
+
+- **Free Starter ($0):** Test Free Modules (#02 Neon Glow Card & #11 Cyber Pulse Badge) immediately.
+- **Pro Monthly ($19/mo):** Full access to all 13+ components & weekly Tuesday Drops.
+- **All-Access Lifetime ($49 Early Bird — 50% Off ~~$99~~):** Limited to the first 20 launch spots. One-time payment for unlimited lifetime access to all modules & future drops.
+
 
 👉 **[Explore Live Interactive Playground →](https://componentverse.space/pricing)**
 # ComponentVerse - Free Cyberpunk Tailwind CSS Components
