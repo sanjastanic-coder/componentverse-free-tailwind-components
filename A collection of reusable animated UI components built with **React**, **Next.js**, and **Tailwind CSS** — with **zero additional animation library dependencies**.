@@ -25,6 +25,15 @@ A collection of free, production-ready animated components built for Next.js and
 🔗 Official Website: https://componentverse.space
 
 🚀 Features
+  ## 🛠️ Installation & Usage
+
+- **Requirements:** React `18+` or `19+`, Next.js `13+` (App Router or Pages Router), and Tailwind CSS `3.4+` or `4.x`.
+- **Setup:** No `npm install` of external animation packages (like Framer Motion or GSAP) is required.
+- **How to use:**
+  1. Create a `components/ui/` folder in your project and paste the `.tsx` component file.
+  2. Interactive components using React hooks (`useRef`, `useState`, `useEffect`) already include `"use client";` at the top.
+  3. Pure CSS/Tailwind components work out-of-the-box in both Server and Client Components.
+
 ⚡ Optimized for Next.js: Copy, paste, and deploy in seconds.
 🎨 Tailwind CSS Powered: Fully customizable styles.
 👾 Futuristic Aesthetic: High-intensity neon glow, matrix layouts, and glitch effects.
@@ -517,8 +526,6 @@ export default function GlassSpotlightPill({
   );
 }
 ```
-
-👉 **Want 14+ more zero-dependency animated components?** Check out the full library at [componentverse.space](https://componentverse.space).
 
 💎 Want More? Get All-Access Lifetime!
 Unlock our full premium catalog including:
