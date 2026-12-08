@@ -349,7 +349,7 @@ export default CyberRadarPulse;
 ```
 ---
 
-## ⚡ FREE MODULE #11: Cyber Pulse Badge (Tuesday Drop)
+### ✨ Glass Spotlight Pill (`GlassSpotlightPill.tsx`)
 
 A zero-dependency interactive system status pill featuring a synchronized sonar pulse, laser hover sweep, and responsive telemetry counter.
 
