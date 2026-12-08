@@ -4,12 +4,9 @@
 
 Production-ready, **Zero-Dependency** animated UI components built for **Next.js** and **Tailwind CSS**.
 
-> 🚀 **Want all 10+ Premium Animated Components?**  
-> Unlock the full interactive catalog (including **Biometric Hold Trigger**, **Green Rooster Matrix**, **Quantum Particle Orbit**, **Cyber Text Glitch**, and weekly Tuesday Drops) at **[www.componentverse.space](https://componentverse.space)**!
-
 ---
 
-🚀 **Want all 13+ Premium Animated Components?**
+🚀 **Want all 14+ Premium Animated Components?**
 
 Unlock the full interactive catalog (including **Biometric Hold Trigger**, **Green Rooster Matrix**, **Quantum Particle Orbit**, **Neural Data Stream**, **Quantum Waveform**, and weekly Tuesday Drops) at **www.componentverse.space**!
 
