@@ -13,7 +13,7 @@ Unlock the full interactive catalog (including **Biometric Hold Trigger**, **Gre
 ### 💎 Available Plans on ComponentVerse
 
 - **Free Starter ($0):** Test Free Modules (#02 Neon Glow Card & #11 Cyber Pulse Badge) immediately.
-- **Pro Monthly ($19/mo):** Full access to all 13+ components & weekly Tuesday Drops.
+- **Pro Monthly ($19/mo):** Full access to all 14+ components & weekly Tuesday Drops.
 - **All-Access Lifetime ($49 Early Bird — 50% Off ~~$99~~):** Limited to the first 20 launch spots. One-time payment for unlimited lifetime access to all modules & future drops.
 
 
