@@ -562,7 +562,6 @@ Dual-harmonic 2D canvas wave synthesizer with interactive hover frequency boost 
 ---
 
 ## 🎁 FREE TUESDAY DROP: Glass Spotlight Pill (Zero Extra Dependencies)
-*Sažetak koda za GlassSpotlightPill komponentu (React & Tailwind CSS) možete pronaći u referentnom dokumentu.*
 
 ## 🚀 NEW RELEASE: Premium Drop #14 — Linear Shimmer Button
 An accessible, high-converting SaaS CTA button with a smooth skew shimmer beam, `focus-visible` keyboard polish, and full `prefers-reduced-motion` support.
