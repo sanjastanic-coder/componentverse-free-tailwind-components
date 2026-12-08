@@ -445,6 +445,83 @@ export function CyberPulseBadge({
 Synchronized telemetry status pill with animated signal bars, laser hover sweep, and real-time latency readout. 
 
 *(Full source code for CyberSignalBadge.tsx is available in the components/CyberSignalBadge.tsx).*
+### 🎁 Tuesday Drop Freebie — Glass Spotlight Pill (Zero Extra Dependencies)
+
+A clean, modern SaaS status pill with zero-rerender pointer-tracking glow. Built with pure React & Tailwind CSS — **0KB extra animation libraries** and full `prefers-reduced-motion` support.
+
+```tsx
+"use client";
+
+import { useRef } from "react";
+import type { PointerEvent, ReactNode } from "react";
+
+interface GlassSpotlightPillProps {
+  children?: ReactNode;
+  /** Set to true only when rendering dynamic live status updates (`role="status"` implies `aria-live="polite"`). */
+  isStatus?: boolean;
+  className?: string;
+}
+
+export default function GlassSpotlightPill({
+  children = "New: ComponentVerse SaaS Collection",
+  isStatus = false,
+  className = "",
+}: GlassSpotlightPillProps) {
+  const pillRef = useRef<HTMLDivElement>(null);
+
+  const handlePointerMove = (e: PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== "mouse" || !pillRef.current) return;
+    const rect = pillRef.current.getBoundingClientRect();
+    pillRef.current.style.setProperty("--cv-x", `${e.clientX - rect.left}px`);
+    pillRef.current.style.setProperty("--cv-y", `${e.clientY - rect.top}px`);
+  };
+
+  const handlePointerLeave = () => {
+    if (!pillRef.current) return;
+    pillRef.current.style.removeProperty("--cv-x");
+    pillRef.current.style.removeProperty("--cv-y");
+  };
+
+  return (
+    <div
+      ref={pillRef}
+      onPointerMove={handlePointerMove}
+      onPointerLeave={handlePointerLeave}
+      role={isStatus ? "status" : undefined}
+      className={[
+        "group relative inline-flex items-center gap-2 overflow-hidden rounded-full",
+        "border border-white/15 bg-neutral-950/90 px-4 py-1.5",
+        "text-xs font-medium text-neutral-200 shadow-sm",
+        "transition-colors duration-300 hover:border-white/30",
+        className,
+      ]
+        .filter(Boolean)
+        .join(" ")}
+    >
+      {/* Zero-rerender mouse spotlight glow (fine-pointer devices only) */}
+      <span
+        aria-hidden="true"
+        style={{
+          background:
+            "radial-gradient(100px circle at var(--cv-x, 50%) var(--cv-y, 50%), rgba(255, 255, 255, 0.18), transparent 80%)",
+        }}
+        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 [@media(hover:hover)_and_(pointer:fine)]:group-hover:opacity-100 motion-reduce:hidden"
+      />
+
+      {/* Status dot (remains clearly visible when reduced-motion is enabled) */}
+      <span aria-hidden="true" className="relative flex h-2 w-2">
+        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75 motion-reduce:hidden" />
+        <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400 ring-2 ring-emerald-500/30" />
+      </span>
+
+      {/* Label */}
+      <span className="relative z-10">{children}</span>
+    </div>
+  );
+}
+```
+
+👉 **Want 14+ more zero-dependency animated components?** Check out the full library at [componentverse.space](https://componentverse.space).
 
 💎 Want More? Get All-Access Lifetime!
 Unlock our full premium catalog including:
@@ -482,5 +559,14 @@ Dual-harmonic 2D canvas wave synthesizer with interactive hover frequency boost 
 
 🔒 **PREMIUM ONLY:** Experience the live interactive demo on www.componentverse.space.
 
+---
+
+## 🎁 FREE TUESDAY DROP: Glass Spotlight Pill (Zero Extra Dependencies)
+*Sažetak koda za GlassSpotlightPill komponentu (React & Tailwind CSS) možete pronaći u referentnom dokumentu.*
+
+## 🚀 NEW RELEASE: Premium Drop #14 — Linear Shimmer Button
+An accessible, high-converting SaaS CTA button with a smooth skew shimmer beam, `focus-visible` keyboard polish, and full `prefers-reduced-motion` support.
+
+🔒 **PREMIUM ONLY:** Experience the live interactive demo on [www.componentverse.space](https://componentverse.space).
 
 
