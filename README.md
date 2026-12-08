@@ -349,7 +349,7 @@ export default CyberRadarPulse;
 ```
 ---
 
-### ✨ Glass Spotlight Pill (`GlassSpotlightPill.tsx`)
+## ⚡ FREE MODULE #11: Cyber Pulse Badge (Tuesday Drop)
 
 A zero-dependency interactive system status pill featuring a synchronized sonar pulse, laser hover sweep, and responsive telemetry counter.
 
@@ -445,7 +445,7 @@ export function CyberPulseBadge({
 Synchronized telemetry status pill with animated signal bars, laser hover sweep, and real-time latency readout. 
 
 *(Full source code for CyberSignalBadge.tsx is available in the components/CyberSignalBadge.tsx).*
-### 🎁 Tuesday Drop Freebie — Glass Spotlight Pill (Zero Extra Dependencies)
+### ✨ Glass Spotlight Pill (`GlassSpotlightPill.tsx`)
 
 A clean, modern SaaS status pill with zero-rerender pointer-tracking glow. Built with pure React & Tailwind CSS — **0KB extra animation libraries** and full `prefers-reduced-motion` support.
 
