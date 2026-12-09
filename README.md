@@ -25,7 +25,7 @@ Want the full interactive catalog — including **Green Rooster Matrix**, **Cybe
 * **Pro Monthly ($19/mo):** Full access to all 14+ components & weekly Tuesday Drops.
 * **All-Access Lifetime ($49 Early Bird — 50% Off ~~$99~~):** Limited to the first 20 launch spots. One-time payment for unlimited lifetime access to all modules & future drops.
 
-👉 **[Explore Live Interactive Playground & Claim 50% Off →](https://www.componentverse.space)**
+👉 [Explore Live Interactive Playground & Claim 50% Off →](https://componentverse.space/pricing)
 
 ---
 
