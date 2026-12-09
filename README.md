@@ -12,7 +12,7 @@ Production-ready, **Zero-Dependency** animated UI components built for **Next.js
 
 * ⚡ **Zero External Dependencies:** Pure React + Tailwind CSS (no Framer Motion, GSAP, or heavy animation bundles).
 * 🎯 **Copy, Paste & Deploy:** Ready for Next.js 13+ (App Router & Pages Router) and React 18 / 19.
-* ♿ **Accessible & Responsive:** Built with `prefers-reduced-motion` support and clean TypeScript types.
+* ♿ **Accessible & Responsive:** Selected components include `prefers-reduced-motion` support and clean TypeScript types.
 * 👾 **High-Contrast Telemetry Aesthetic:** Smooth neon glows, matrix layouts, sonar pulses, and interactive hover effects.
 
 ---
