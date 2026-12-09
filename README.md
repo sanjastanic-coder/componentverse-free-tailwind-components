@@ -537,8 +537,10 @@ export default function GlassSpotlightPill({
   );
 }
 ```
- Selected modules from the premium collection:
- 
+### ✨ Featured Premium Modules
+
+Explore selected highlights from the ComponentVerse premium collection, featuring advanced animations, interactive effects, and distinctive cyber-inspired designs.
+
 * **Green Rooster Matrix** (Procedural emerald core telemetry layers)
 * **Cyber Text Glitch** (Realtime typographic interference)
 * **Matrix Text Decoder** (Cyberpunk hover effect)
