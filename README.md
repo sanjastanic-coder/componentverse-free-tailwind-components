@@ -17,7 +17,7 @@ Production-ready, **Zero-Dependency** animated UI components built for **Next.js
 
 ---
 
-## 💎 Unlock the Full 14-Module Interactive Catalog
+## 💎 Unlock the Full 14+ Premium Components Catalog
 
 Want the full interactive catalog — including **Green Rooster Matrix**, **Cyber Text Glitch**, **Quantum Particle Orbit**, **Biometric Hold Trigger**, **Neural Data Stream**, **Quantum Waveform**, **Linear Shimmer Button**, and weekly Tuesday Drops?
 
