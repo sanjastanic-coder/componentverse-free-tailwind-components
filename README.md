@@ -537,10 +537,8 @@ export default function GlassSpotlightPill({
   );
 }
 ```
+ Selected modules from the premium collection:
  
-## 💎 Full 14-Module Catalog & Premium Drops  
-
-Unlock our full premium catalog including:
 * **Green Rooster Matrix** (Procedural emerald core telemetry layers)
 * **Cyber Text Glitch** (Realtime typographic interference)
 * **Matrix Text Decoder** (Cyberpunk hover effect)
@@ -564,7 +562,5 @@ Elegant animated CTA button with a smooth shimmer effect and keyboard accessibil
 ---
 
 **Want access to all premium components?**
-
-Explore the full collection, interactive demos, and lifetime access options.
 
 👉 **[Explore ComponentVerse Premium](https://componentverse.space/pricing)**
