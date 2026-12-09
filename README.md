@@ -17,7 +17,7 @@ Production-ready, **Zero-Dependency** animated UI components built for **Next.js
 
 ---
 
-## 💎 Unlock All 14+ Premium Components
+## 💎 Unlock the Full 14-Module Interactive Catalog
 
 Want the full interactive catalog — including **Green Rooster Matrix**, **Cyber Text Glitch**, **Quantum Particle Orbit**, **Biometric Hold Trigger**, **Neural Data Stream**, **Quantum Waveform**, **Linear Shimmer Button**, and weekly Tuesday Drops?
 
@@ -537,8 +537,9 @@ export default function GlassSpotlightPill({
   );
 }
 ```
+ 
+## 💎 Full 14-Module Catalog & Premium Drops  
 
-💎 Want More? Get All-Access Lifetime!
 Unlock our full premium catalog including:
 * **Green Rooster Matrix** (Procedural emerald core telemetry layers)
 * **Cyber Text Glitch** (Realtime typographic interference)
