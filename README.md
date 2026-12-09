@@ -2,43 +2,54 @@
 
 > ⭐ **Like these free components?** Please give this repository a **Star** at the top right — it helps more developers discover our open-source modules!
 
-Production-ready, **Zero-Dependency** animated UI components built for **Next.js** and **Tailwind CSS**.
+Production-ready, **Zero-Dependency** animated UI components built for **Next.js** and **Tailwind CSS**. Designed for high-performance telemetry layers, SaaS interfaces, and futuristic web applications.
+
+🔗 **Official Website & Live Playground:** [www.componentverse.space](https://www.componentverse.space)
 
 ---
 
-🚀 **Want all 14+ Premium Animated Components?**
+## 🚀 Why ComponentVerse?
 
-Unlock the full interactive catalog (including **Biometric Hold Trigger**, **Green Rooster Matrix**, **Quantum Particle Orbit**, **Neural Data Stream**, **Quantum Waveform**, and weekly Tuesday Drops) at **www.componentverse.space**!
+* ⚡ **Zero External Dependencies:** Pure React + Tailwind CSS (no Framer Motion, GSAP, or heavy animation bundles).
+* 🎯 **Copy, Paste & Deploy:** Ready for Next.js 13+ (App Router & Pages Router) and React 18 / 19.
+* ♿ **Accessible & Responsive:** Built with `prefers-reduced-motion` support and clean TypeScript types.
+* 👾 **High-Contrast Telemetry Aesthetic:** Smooth neon glows, matrix layouts, sonar pulses, and interactive hover effects.
 
-### 💎 Available Plans on ComponentVerse
+---
 
-- **Free Starter ($0):** Test Free Modules (#02 Neon Glow Card & #11 Cyber Pulse Badge) immediately.
-- **Pro Monthly ($19/mo):** Full access to all 14+ components & weekly Tuesday Drops.
-- **All-Access Lifetime ($49 Early Bird — 50% Off ~~$99~~):** Limited to the first 20 launch spots. One-time payment for unlimited lifetime access to all modules & future drops.
+## 💎 Unlock All 14+ Premium Components
 
+Want the full interactive catalog — including **Green Rooster Matrix**, **Cyber Text Glitch**, **Quantum Particle Orbit**, **Biometric Hold Trigger**, **Neural Data Stream**, **Quantum Waveform**, **Linear Shimmer Button**, and weekly Tuesday Drops?
 
-👉 **[Explore Live Interactive Playground →](https://componentverse.space/pricing)**
-# ComponentVerse - Free Cyberpunk Tailwind CSS Components
+* **Free Starter ($0):** Use all free open-source modules in this repository immediately.
+* **Pro Monthly ($19/mo):** Full access to all 14+ components & weekly Tuesday Drops.
+* **All-Access Lifetime ($49 Early Bird — 50% Off ~~$99~~):** Limited to the first 20 launch spots. One-time payment for unlimited lifetime access to all modules & future drops.
 
-A collection of free, production-ready animated components built for Next.js and Tailwind CSS. Designed for high-performance telemetry layers, sci-fi interfaces, and futuristic webs.
+👉 **[Explore Live Interactive Playground & Claim 50% Off →](https://www.componentverse.space)**
 
-🔗 Official Website: https://componentverse.space
+---
 
-🚀 Features
-  ## 🛠️ Installation & Usage
+## 🛠️ Installation & Usage
 
-- **Requirements:** React `18+` or `19+`, Next.js `13+` (App Router or Pages Router), and Tailwind CSS `3.4+` or `4.x`.
-- **Setup:** No `npm install` of external animation packages (like Framer Motion or GSAP) is required.
-- **How to use:**
+* **Requirements:** React 18+ or 19+, Next.js 13+, and Tailwind CSS 3.4+ or 4.x.
+* **Setup:** No `npm install` of external animation libraries is required.
+* **How to use:**
   1. Create a `components/ui/` folder in your project and paste the `.tsx` component file.
   2. Interactive components using React hooks (`useRef`, `useState`, `useEffect`) already include `"use client";` at the top.
-  3. Pure CSS/Tailwind components work out-of-the-box in both Server and Client Components.
+  3. Import and render the component anywhere in your application.
 
-⚡ Optimized for Next.js: Copy, paste, and deploy in seconds.
-🎨 Tailwind CSS Powered: Fully customizable styles.
-👾 Futuristic Aesthetic: High-intensity neon glow, matrix layouts, and glitch effects.
+---
 
-📦 Included Free Components
+## 📦 Included Free Components
+
+1. **Neon Glow Card** (`NeonGlowCard.tsx`)
+2. **Cyber Telemetry Metric Card** (`TelemetryMetricCard.tsx`)
+3. **Neon Cyber Button** (`NeonCyberButton.tsx`)
+4. **Cyber Radar Pulse** (`CyberRadarPulse.tsx`)
+5. **Cyber Pulse Badge** (`CyberPulseBadge.tsx`)
+6. **Cyber Signal Badge** (`components/CyberSignalBadge.tsx`)
+7. **Glass Spotlight Pill** (`GlassSpotlightPill.tsx`)
+
 
 ### ⚡ Neon Glow Card Component (`NeonGlowCard.tsx`)
 High-intensity cyan neon glow vectors with reactive data telemetry layers, high-precision tech corners, and an animated telemetry pulse.
